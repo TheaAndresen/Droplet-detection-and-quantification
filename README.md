@@ -13,6 +13,14 @@
 - Bio-Formats plugin
 - ND2 image files of droplets
 
+### Workflow
+- Place image files in a folder.
+- Open Fiji.
+- Run Countdroplets_from_folder.ijm.
+- Select image folder.
+- Verify detected droplets manually.
+- Export droplet counts and size measurements.
+
 ### Outputs:
 - droplets.csv
 - summary.csv
